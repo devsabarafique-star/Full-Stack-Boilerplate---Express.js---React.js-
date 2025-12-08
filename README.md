@@ -45,4 +45,3 @@ npm run test # run project tests under `cypress/e2e`
 
 ---
 
-Authored by [Alva Labs](https://www.alvalabs.io/).
